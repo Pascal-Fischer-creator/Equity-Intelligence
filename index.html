@@ -25,7 +25,7 @@ body{background:
 }
 .mono{font-family:'JetBrains Mono',monospace;font-feature-settings:"tnum"}
 .serif{font-family:'Fraunces',Georgia,serif;font-optical-sizing:auto}
-
+ 
 /* ====== HEADER ====== */
 header{
   border-bottom:1px solid var(--line);
@@ -58,22 +58,6 @@ h1 em{font-style:italic;color:var(--accent);font-weight:400}
 .upload-btn:hover{background:#fff;transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--accent)}
 .upload-btn.ghost-btn{background:transparent;color:var(--ink2);border:1px solid var(--line2)}
 .upload-btn.ghost-btn:hover{color:var(--accent);border-color:var(--accent);background:transparent;box-shadow:none}
-.conn-indicator{
-  display:flex;align-items:center;gap:8px;padding:8px 12px;
-  background:var(--bg2);border:1px solid var(--line2);
-  font-size:10px;text-transform:uppercase;letter-spacing:0.1em;color:var(--ink3);
-  font-family:'JetBrains Mono',monospace;cursor:default;
-}
-.conn-dot{
-  width:8px;height:8px;border-radius:50%;background:var(--ink3);
-  transition:all .3s;
-}
-.conn-indicator.online .conn-dot{background:var(--accent);box-shadow:0 0 8px var(--accent);animation:pulse 2s infinite}
-.conn-indicator.offline .conn-dot{background:var(--red)}
-.conn-indicator.online .conn-label{color:var(--accent)}
-.conn-indicator.offline .conn-label{color:var(--red)}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
-
 /* ====== NAV ====== */
 nav.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);padding:0 32px;background:var(--bg2)}
 nav.tabs button{
@@ -85,13 +69,13 @@ nav.tabs button:hover{color:var(--ink)}
 nav.tabs button.active{color:var(--accent);border-bottom-color:var(--accent)}
 nav.tabs button .num{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink3);margin-right:6px;font-weight:400}
 nav.tabs button.active .num{color:var(--accent)}
-
+ 
 /* ====== LAYOUT ====== */
 main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 .view{display:none;animation:fadeUp .5s ease}
 .view.active{display:block}
 @keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-
+ 
 /* ====== UPLOAD SCREEN ====== */
 .upload-zone{
   border:1px dashed var(--line2);padding:60px 40px;text-align:center;
@@ -101,7 +85,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 .upload-zone h2{font-family:'Fraunces',serif;font-size:32px;font-weight:400;margin-bottom:8px}
 .upload-zone p{color:var(--ink2);margin-bottom:24px}
 .upload-zone .big-icon{font-size:48px;color:var(--accent);margin-bottom:16px;font-family:'Fraunces',serif}
-
+ 
 /* ====== KPI STRIP ====== */
 .kpi-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:28px}
 .kpi{background:var(--bg2);padding:18px 20px;position:relative;overflow:hidden}
@@ -111,7 +95,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 .kpi-sub{font-size:10px;color:var(--ink2);margin-top:6px;font-family:'JetBrains Mono',monospace}
 .kpi-sub.up{color:var(--green)} .kpi-sub.down{color:var(--red)}
 .kpi::after{content:'';position:absolute;top:0;right:0;width:30px;height:1px;background:var(--accent);opacity:.5}
-
+ 
 /* ====== FILTERS ====== */
 .filters{
   display:grid;grid-template-columns:repeat(4,1fr) auto;gap:14px;
@@ -129,7 +113,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
   font-family:'Inter',sans-serif;transition:all .2s;
 }
 .filter-clear:hover{border-color:var(--accent);color:var(--accent)}
-
+ 
 /* ====== PANELS ====== */
 .grid{display:grid;gap:24px}
 .grid-2{grid-template-columns:1.6fr 1fr}
@@ -141,7 +125,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 }
 .panel-title small{font-family:'JetBrains Mono',monospace;font-size:9px;color:var(--ink3);text-transform:uppercase;letter-spacing:0.14em;font-weight:400}
 .panel-sub{font-size:11px;color:var(--ink2);margin-bottom:18px}
-
+ 
 /* ====== TOP STOCKS LIST ====== */
 .top-stocks{margin-top:0}
 .stock-row{
@@ -165,7 +149,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 .score-2{background:rgba(212,255,58,0.2);color:var(--accent);border:1px solid var(--accent)}
 .score-3{background:rgba(255,184,77,0.15);color:var(--amber);border:1px solid rgba(255,184,77,0.3)}
 .score-4{background:rgba(255,77,109,0.15);color:var(--red);border:1px solid rgba(255,77,109,0.3)}
-
+ 
 .list-header{
   display:grid;grid-template-columns:32px 60px 1fr 90px 80px 90px 80px;gap:14px;
   padding:10px 14px;border-bottom:1px solid var(--line2);
@@ -173,7 +157,7 @@ main{padding:28px 32px 60px;max-width:1700px;margin:0 auto}
 }
 .list-header div{text-align:right}
 .list-header div:nth-child(-n+3){text-align:left}
-
+ 
 /* ====== CHARTS ====== */
 .chart-wrap{position:relative;width:100%}
 svg.chart{width:100%;display:block;overflow:visible}
@@ -183,7 +167,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .axis-line{stroke:var(--line2);stroke-width:1}
 .grid-line{stroke:var(--line);stroke-width:1;stroke-dasharray:2,3}
 .bar-label{font-family:'JetBrains Mono',monospace;font-size:9px;fill:var(--ink2)}
-
+ 
 /* ====== TARGETS EDITOR ====== */
 .sector-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
 .sector-tab{
@@ -211,7 +195,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--accent)}
 .btn-ghost{background:transparent;color:var(--ink2);border:1px solid var(--line2)}
 .btn-ghost:hover{color:var(--accent);border-color:var(--accent);box-shadow:none;transform:none}
-
+ 
 /* ====== HISTORY ====== */
 .history-list{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
 .history-item{
@@ -225,29 +209,29 @@ svg.chart{width:100%;display:block;overflow:visible}
 .history-item button{background:transparent;border:1px solid var(--line2);color:var(--ink3);padding:6px 12px;font-size:10px;cursor:pointer;font-family:'Inter',sans-serif;text-transform:uppercase;letter-spacing:0.1em;transition:all .2s}
 .history-item button:hover{color:var(--red);border-color:var(--red)}
 .empty{padding:40px;text-align:center;color:var(--ink3);font-style:italic;font-family:'Fraunces',serif;font-size:14px}
-
+ 
 /* ====== TOAST ====== */
 .toast{position:fixed;bottom:24px;right:24px;background:var(--accent);color:#000;padding:14px 22px;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:0.12em;z-index:1000;animation:toastIn .3s;box-shadow:4px 4px 0 rgba(0,0,0,0.4)}
 @keyframes toastIn{from{transform:translateY(20px);opacity:0}to{transform:none;opacity:1}}
-
+ 
 /* ====== SCROLLBAR ====== */
 ::-webkit-scrollbar{width:10px;height:10px}
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--line2)}
 ::-webkit-scrollbar-thumb:hover{background:var(--accent)}
-
+ 
 /* responsive */
 @media (max-width:1100px){
   .kpi-strip{grid-template-columns:repeat(3,1fr)}
   .grid-2,.grid-3{grid-template-columns:1fr}
   .filters{grid-template-columns:repeat(2,1fr)}
 }
-
+ 
 /* ====== STAR / WATCHLIST ====== */
 .star{cursor:pointer;color:var(--ink3);font-size:16px;transition:all .2s;display:inline-block;line-height:1;user-select:none}
 .star:hover{color:var(--gold);transform:scale(1.2)}
 .star.on{color:var(--gold);text-shadow:0 0 12px rgba(228,184,92,0.5)}
-
+ 
 /* ====== MODAL ====== */
 .modal-backdrop{
   position:fixed;inset:0;background:rgba(5,8,12,0.85);backdrop-filter:blur(8px);
@@ -302,7 +286,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .score-block .lbl{font-size:9px;text-transform:uppercase;letter-spacing:0.14em;color:var(--ink3);font-weight:500}
 .score-block .val{font-family:'Fraunces',serif;font-size:46px;font-weight:500;line-height:1;color:var(--accent);margin:6px 0}
 .score-block .sub{font-size:11px;color:var(--ink2);font-family:'JetBrains Mono',monospace}
-
+ 
 /* ====== COLLAPSIBLE ====== */
 .collapsible{border:1px solid var(--line);background:var(--bg2);margin-bottom:8px}
 .collapsible-head{
@@ -334,7 +318,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .bin-chip .ct{margin-left:8px;color:var(--ink3);font-size:9px}
 .bin-chip.on .ct{color:rgba(0,0,0,0.6)}
 .bin-desc{font-size:10px;color:var(--ink3);font-style:italic;margin-bottom:10px;line-height:1.5;font-family:'Fraunces',serif}
-
+ 
 /* ====== RANKING MODE SELECTOR ====== */
 .mode-switch{display:inline-flex;background:var(--bg);border:1px solid var(--line2);margin-bottom:18px}
 .mode-switch button{
@@ -345,7 +329,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .mode-switch button:last-child{border-right:none}
 .mode-switch button:hover{color:var(--ink)}
 .mode-switch button.active{background:var(--accent);color:#000;font-weight:600}
-
+ 
 /* ====== COMPARE TOOL ====== */
 .compare-slots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:24px}
 .compare-slot{
@@ -372,7 +356,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .compare-table tbody td{font-family:'JetBrains Mono',monospace;color:var(--ink);font-weight:500}
 .compare-table tbody td.best{color:var(--accent);background:rgba(212,255,58,0.05)}
 .compare-table tbody td.worst{color:var(--red);background:rgba(255,77,109,0.05)}
-
+ 
 /* picker overlay */
 .picker-list{max-height:400px;overflow-y:auto;background:var(--bg);border:1px solid var(--line2)}
 .picker-list .pick-row{padding:10px 14px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);font-size:12px}
@@ -384,7 +368,7 @@ svg.chart{width:100%;display:block;overflow:visible}
   padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:13px;outline:none;margin-bottom:14px;
 }
 .picker-search:focus{border-color:var(--accent)}
-
+ 
 /* ====== ALERT BADGES ====== */
 .alert-badge{
   display:inline-block;background:rgba(255,77,109,0.15);border:1px solid var(--red);color:var(--red);
@@ -403,7 +387,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 .alert-list-item .ai-cond{font-size:11px;color:var(--ink2)}
 .alert-list-item .ai-status{font-family:'JetBrains Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:0.1em}
 .ai-active{color:var(--green)} .ai-fired{color:var(--accent)} .ai-pending{color:var(--ink3)}
-
+ 
 /* ====== NOTIFICATION DOT ====== */
 .notif-dot{
   position:relative;
@@ -417,7 +401,7 @@ svg.chart{width:100%;display:block;overflow:visible}
 </style>
 </head>
 <body>
-
+ 
 <header>
   <div class="brand">
     <div class="brand-mark"><span>↗</span></div>
@@ -429,18 +413,13 @@ svg.chart{width:100%;display:block;overflow:visible}
   <div class="header-right">
     <div class="dataset-info" id="dsInfo">
       <div>No dataset loaded</div>
-      <div style="font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:var(--ink3);margin-top:3px">Click ↻ Refresh to load latest</div>
+      <div style="font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:var(--ink3);margin-top:3px">Snapshots sync automatically from Supabase</div>
     </div>
-    <div class="conn-indicator" id="connInd" title="Local archive server status">
-      <span class="conn-dot"></span><span class="conn-label">checking…</span>
-    </div>
-    <button class="upload-btn ghost-btn" id="syncAllBtn" onclick="syncAllHistory()" title="Pull every CSV from your archive folder as historical snapshots">↓ Sync All</button>
     <button class="upload-btn ghost-btn" onclick="recalculateAll()" title="Re-enrich all rows from most recent snapshot and refresh every view">⟳ Recalculate</button>
-    <button class="upload-btn" id="refreshBtn" onclick="refreshLatest()" title="Load the newest CSV from your archive folder">↻ Refresh</button>
     <input type="file" id="fileInput" accept=".csv" style="display:none" multiple>
   </div>
 </header>
-
+ 
 <nav class="tabs">
   <button class="active" data-view="overview"><span class="num">01</span>Overview</button>
   <button data-view="ranking"><span class="num">02</span>Top 100 Valuable</button>
@@ -453,24 +432,22 @@ svg.chart{width:100%;display:block;overflow:visible}
   <button data-view="alerts"><span class="num">09</span>Alerts <span id="alBadge" class="notif-dot" data-count="0"></span></button>
   <button data-view="filters"><span class="num">10</span>Filters &amp; Groups</button>
 </nav>
-
+ 
 <main>
-
+ 
 <!-- ============================== OVERVIEW ============================== -->
 <section class="view active" id="view-overview">
   <div id="emptyOverview" class="upload-zone">
     <div class="big-icon">↑</div>
     <h2>Begin <em style="font-style:italic;color:var(--accent)">analysis</em></h2>
-    <p>Start the local archive server (<span class="mono" style="color:var(--accent)">python3 watch_archive.py</span>) and click <b>↻ Refresh</b> to load the newest snapshot,<br>or <b>↓ Sync All</b> to import every archived CSV at once. Drag &amp; drop also still works.</p>
+    <p>Snapshots sync automatically from Supabase once uploaded there.<br>You can also drag &amp; drop a CSV file here, or pick one manually.</p>
     <div style="display:flex;gap:12px;justify-content:center;margin-top:18px">
-      <button class="upload-btn" onclick="refreshLatest()">↻ Refresh from Archive</button>
-      <button class="upload-btn ghost-btn" onclick="syncAllHistory()">↓ Sync All History</button>
       <button class="upload-btn ghost-btn" onclick="document.getElementById('fileInput').click()">Pick file manually</button>
     </div>
   </div>
-
+ 
   <div id="contentOverview" style="display:none">
-
+ 
     <!-- ====== STOCK DRILLDOWN ====== -->
     <div class="panel" style="margin-bottom:24px;background:linear-gradient(135deg,var(--bg2),var(--bg3));position:relative;overflow:visible">
       <div class="panel-title">Drill into a <em class="serif" style="font-style:italic;color:var(--accent)">single stock</em> <small>// search · select · explore</small></div>
@@ -482,9 +459,9 @@ svg.chart{width:100%;display:block;overflow:visible}
       </div>
       <div id="drillResult" style="margin-top:18px"></div>
     </div>
-
+ 
     <div class="kpi-strip" id="kpiStrip"></div>
-
+ 
     <div class="filters" id="filterBar">
       <div class="filter-grp">
         <label>Sector</label>
@@ -504,7 +481,7 @@ svg.chart{width:100%;display:block;overflow:visible}
       </div>
       <button class="filter-clear" onclick="clearFilters()">Reset</button>
     </div>
-
+ 
     <div class="grid grid-2" style="margin-bottom:24px">
       <div class="panel">
         <div class="panel-title">Sector Distribution <small>// stocks per sector</small></div>
@@ -517,13 +494,13 @@ svg.chart{width:100%;display:block;overflow:visible}
         <div class="chart-wrap" id="chartCountry"></div>
       </div>
     </div>
-
+ 
     <div class="panel">
       <div class="panel-title">Valuation Landscape <small>// Frwd PE × Ø Rendite (3J) %</small></div>
       <div class="panel-sub">Each dot is a stock. Lower-left = cheap &amp; high return. Top 100 highlighted in lime.</div>
       <div class="chart-wrap" id="chartScatter"></div>
     </div>
-
+ 
     <div class="panel" style="margin-top:24px">
       <div class="panel-title">Full Stock <em class="serif" style="font-style:italic;color:var(--accent)">Universe</em> <small>// all stocks · sortable</small></div>
       <div class="panel-sub">Complete list of all stocks after filters. Click any column header to sort. Click any row for full details.</div>
@@ -542,20 +519,20 @@ svg.chart{width:100%;display:block;overflow:visible}
     </div>
   </div>
 </section>
-
+ 
 <!-- ============================== TOP 20 RANKING ============================== -->
 <section class="view" id="view-ranking">
   <div class="panel">
     <div class="panel-title">Top 100 <em class="serif" style="font-style:italic;color:var(--accent)">Most Valuable</em> Stocks <small>// scored by sector-weighted target metrics</small></div>
     <div class="panel-sub">Switch between three independent ranking strategies. Click any row for full details &amp; score breakdown. Always reflects the most recent uploaded snapshot.</div>
-
+ 
     <div class="mode-switch" id="rankModeSwitch" style="margin-top:14px">
       <button class="active" data-mode="sector">Sector-Weighted Score</button>
       <button data-mode="magic">Magic Formula</button>
       <button data-mode="momentum">Value Momentum</button>
     </div>
     <div class="panel-sub" id="rankModeDesc" style="margin-top:-8px;margin-bottom:14px;font-style:italic"></div>
-
+ 
     <div class="filters" style="margin-top:18px">
       <div class="filter-grp">
         <label>Sector</label>
@@ -575,7 +552,7 @@ svg.chart{width:100%;display:block;overflow:visible}
       </div>
       <button class="filter-clear" onclick="clearRankFilters()">Reset</button>
     </div>
-
+ 
     <div class="list-header" style="margin-top:20px;grid-template-columns:32px 28px 60px 1fr 80px 70px 80px 80px 60px">
       <div>#</div><div></div><div>Ticker</div><div>Company</div>
       <div>Score</div><div title="% of sector weights that had scoreable data">Cov.</div><div>Frwd PE</div><div>3Y Return %</div><div>Sector</div>
@@ -583,7 +560,7 @@ svg.chart{width:100%;display:block;overflow:visible}
     <div id="topStocksList" class="top-stocks"></div>
   </div>
 </section>
-
+ 
 <!-- ============================== SECTORS ============================== -->
 <section class="view" id="view-sectors">
   <div class="panel" style="margin-bottom:24px">
@@ -591,7 +568,7 @@ svg.chart{width:100%;display:block;overflow:visible}
     <div class="panel-sub">Compare key valuation & growth metrics across sectors at a glance</div>
     <div id="sectorMatrix" style="margin-top:16px"></div>
   </div>
-
+ 
   <div class="grid grid-2">
     <div class="panel">
       <div class="panel-title">Median Frwd PE by Sector <small>// valuation snapshot</small></div>
@@ -603,53 +580,42 @@ svg.chart{width:100%;display:block;overflow:visible}
     </div>
   </div>
 </section>
-
+ 
 <!-- ============================== TARGETS EDITOR ============================== -->
 <section class="view" id="view-targets">
   <div class="panel">
     <div class="panel-title">Sector <em class="serif" style="font-style:italic;color:var(--accent)">Target Metrics</em> <small>// editable thresholds & weights</small></div>
     <div class="panel-sub">Defaults loaded from your "Target Metric by sector" sheet. Adjust weights and band thresholds per sector — changes save automatically and feed into the Top 20 ranking.</div>
-
+ 
     <div class="sector-tabs" id="sectorTabs"></div>
-
+ 
     <div class="target-grid" id="targetGrid"></div>
-
+ 
     <div class="target-actions">
       <button class="btn-ghost btn" onclick="resetTargets()">↺ Reset to Defaults</button>
       <button class="btn" onclick="saveTargets()">Save Changes</button>
     </div>
   </div>
 </section>
-
+ 
 <!-- ============================== HISTORY ============================== -->
 <section class="view" id="view-history">
-  <div class="panel" style="margin-bottom:24px">
-    <div class="panel-title">Upload <em class="serif" style="font-style:italic;color:var(--accent)">Multiple Files</em> <small>// build historical depth</small></div>
-    <div class="panel-sub">Drag &amp; drop one or many <span class="mono" style="color:var(--accent)">analyse_ergebnisse_DDMMYY.csv</span> files here. Each is saved as a separate snapshot. Duplicates are skipped automatically.</div>
-    <div id="historyDropZone" class="upload-zone" style="margin-top:14px;padding:40px 20px;min-height:auto">
-      <div style="font-family:'Fraunces',serif;font-size:20px;font-weight:400;margin-bottom:6px">↑ Drop CSV files here</div>
-      <div style="color:var(--ink2);font-size:12px;margin-bottom:14px">or click to pick files (multi-select supported)</div>
-      <div id="uploadProgress" style="display:none;font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent);margin-top:12px"></div>
-    </div>
-    <input type="file" id="historyFileInput" accept=".csv" multiple style="display:none">
-    <div style="margin-top:12px;font-size:11px;color:var(--ink3)">
-      <span id="sbStatusLabel"></span>
-    </div>
-  </div>
-
   <div class="panel">
     <div class="panel-title">Historical <em class="serif" style="font-style:italic;color:var(--accent)">Snapshots</em> <small>// every uploaded csv is stored</small></div>
-    <div class="panel-sub">Track how key metrics evolve across uploads. Switch active snapshot or delete old ones.</div>
+    <div class="panel-sub">Track how key metrics evolve across uploads. Switch active snapshot or delete old ones. New snapshots sync in automatically from Supabase.</div>
+    <div style="margin-top:8px;font-size:11px;color:var(--ink3)">
+      <span id="sbStatusLabel"></span>
+    </div>
     <div class="history-list" id="historyList" style="margin-top:18px"></div>
   </div>
-
+ 
   <div class="panel" style="margin-top:24px">
     <div class="panel-title">Key Metric Development <small>// across all snapshots</small></div>
     <div class="panel-sub">Median values per upload, ordered chronologically</div>
     <div class="chart-wrap" id="chartHistory" style="margin-top:16px"></div>
   </div>
 </section>
-
+ 
 <!-- ============================== RECOMMENDATIONS ============================== -->
 <section class="view" id="view-recommend">
   <div class="panel" style="margin-bottom:24px">
@@ -658,14 +624,14 @@ svg.chart{width:100%;display:block;overflow:visible}
       Cross-snapshot analysis of metric trajectories. The engine learns which metric shifts historically preceded score &amp; price improvements,
       then surfaces stocks currently exhibiting those same leading patterns.
     </div>
-
+ 
     <div id="recoEmpty" class="empty" style="display:none;padding:60px 20px">
       Upload at least <b style="color:var(--accent)">2 snapshots</b> of analyse_ergebnisse.csv on different dates<br>
       to enable predictive pattern detection.
     </div>
-
+ 
     <div id="recoContent" style="display:none">
-
+ 
       <!-- ====== STOCK DRILLDOWN ====== -->
       <div class="panel" style="margin-top:20px;background:linear-gradient(135deg,var(--bg2),var(--bg3));position:relative;overflow:visible">
         <div class="panel-title">Drill into a <em class="serif" style="font-style:italic;color:var(--accent)">specific stock</em> <small>// search · select · explore</small></div>
@@ -677,10 +643,10 @@ svg.chart{width:100%;display:block;overflow:visible}
         </div>
         <div id="drillResultReco" style="margin-top:18px"></div>
       </div>
-
+ 
       <!-- pattern strength readout -->
       <div class="kpi-strip" id="recoKpis" style="margin-top:20px;margin-bottom:24px"></div>
-
+ 
       <!-- learned patterns -->
       <div class="grid grid-2" style="margin-bottom:24px">
         <div class="panel" style="background:var(--bg3);border-color:var(--line2)">
@@ -694,7 +660,7 @@ svg.chart{width:100%;display:block;overflow:visible}
           <div class="chart-wrap" id="chartSectorMomentum"></div>
         </div>
       </div>
-
+ 
       <!-- the ranked recommendations -->
       <div class="filters">
         <div class="filter-grp">
@@ -720,13 +686,13 @@ svg.chart{width:100%;display:block;overflow:visible}
         </div>
         <button class="filter-clear" onclick="clearRecFilters()">Reset</button>
       </div>
-
+ 
       <div class="list-header" style="grid-template-columns:32px 60px 1fr 90px 80px 90px 1fr">
         <div>#</div><div>Ticker</div><div>Company</div>
         <div>Signal</div><div>Conf.</div><div>Δ Score</div><div>Pattern</div>
       </div>
       <div id="recoList" class="top-stocks"></div>
-
+ 
       <div style="margin-top:20px;padding:14px 18px;background:var(--bg3);border-left:2px solid var(--accent);font-size:11px;color:var(--ink2);line-height:1.7">
         <b style="color:var(--accent);text-transform:uppercase;letter-spacing:0.1em;font-size:10px">How it works</b><br>
         For each stock that appears in ≥2 snapshots, the engine computes per-metric deltas. It then correlates each metric's change with the resulting composite-score change across <i>all</i> stocks to identify <b>leading indicators</b>. Stocks whose <i>most recent</i> metric movements align with those leading indicators receive higher BUY signals. <b>Confidence</b> blends pattern strength × data coverage × signal magnitude. This is a heuristic backtest on your own data — not investment advice.
@@ -734,7 +700,7 @@ svg.chart{width:100%;display:block;overflow:visible}
     </div>
   </div>
 </section>
-
+ 
 <!-- ============================== WATCHLIST ============================== -->
 <section class="view" id="view-watchlist">
   <div class="panel">
@@ -747,7 +713,7 @@ svg.chart{width:100%;display:block;overflow:visible}
     <div id="watchlistList" class="top-stocks"></div>
   </div>
 </section>
-
+ 
 <!-- ============================== COMPARE ============================== -->
 <section class="view" id="view-compare">
   <div class="panel">
@@ -757,13 +723,13 @@ svg.chart{width:100%;display:block;overflow:visible}
     <div id="compareTable"></div>
   </div>
 </section>
-
+ 
 <!-- ============================== ALERTS ============================== -->
 <section class="view" id="view-alerts">
   <div class="panel">
     <div class="panel-title">Smart <em class="serif" style="font-style:italic;color:var(--accent)">Alerts</em> <small>// score & signal triggers</small></div>
     <div class="panel-sub">Get notified when a stock crosses a threshold. Alerts evaluate against the active snapshot &amp; the recommendation engine after every upload.</div>
-
+ 
     <div class="alert-form">
       <div class="filter-grp">
         <label>Ticker</label>
@@ -785,17 +751,17 @@ svg.chart{width:100%;display:block;overflow:visible}
       </div>
       <button class="btn" onclick="addAlert()">+ Add Alert</button>
     </div>
-
+ 
     <div id="alertsList"></div>
   </div>
 </section>
-
+ 
 <!-- ============================== FILTERS & GROUPS ============================== -->
 <section class="view" id="view-filters">
   <div class="panel">
     <div class="panel-title">Advanced <em class="serif" style="font-style:italic;color:var(--accent)">Filters &amp; Groups</em> <small>// data_output style filtering</small></div>
     <div class="panel-sub">All 14 group filters from your Excel <span class="mono" style="color:var(--accent)">Data_Output</span> sheet, organized by metric. Click any group to expand the available bins. Multi-select chips compose into the active filter set.</div>
-
+ 
     <div style="display:flex;gap:12px;margin:18px 0;align-items:center;flex-wrap:wrap">
       <div style="font-size:11px;color:var(--ink2)">
         <b id="advFilterCount" style="color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:14px">0</b> filters active &nbsp;·&nbsp;
@@ -804,18 +770,18 @@ svg.chart{width:100%;display:block;overflow:visible}
       <button class="filter-clear" onclick="clearAdvFilters()">Reset All</button>
       <button class="btn" onclick="document.querySelector('nav.tabs button[data-view=ranking]').click()">Apply &amp; View Results →</button>
     </div>
-
+ 
     <div id="advFilterGroups"></div>
   </div>
 </section>
-
+ 
 </main>
-
+ 
 <!-- ============================== STOCK DETAIL MODAL ============================== -->
 <div class="modal-backdrop" id="modalBackdrop" onclick="if(event.target===this)closeModal()">
   <div class="modal" id="modal"></div>
 </div>
-
+ 
 <!-- ============================== STOCK PICKER MODAL ============================== -->
 <div class="modal-backdrop" id="pickerBackdrop" onclick="if(event.target===this)closePicker()">
   <div class="modal" style="max-width:600px">
@@ -829,13 +795,13 @@ svg.chart{width:100%;display:block;overflow:visible}
     </div>
   </div>
 </div>
-
+ 
 <script>
 /* ============================================================ */
 /* SECTOR TARGETS — extracted from Stock_Analysis_2_0.xlsx       */
 /* ============================================================ */
 const DEFAULT_TARGETS = {"Technology":{"weights":{"frwdPE":0.15,"pegRatio":0,"high52pct":0.1,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.35,"pretax3J":0,"opMargin":0.3,"netDebtFCF":0.1,"roic":0,"evPretax":0,"epsTTMpct":0,"divYield":0},"targets":{"frwdPE":{"cheap":"<20","attractive":">=20<35","neutral":">=35<50","unattractive":">=50"},"pegRatio":{"cheap":"<1","attractive":">=1<1.5","neutral":">=1.5<2","unattractive":">=2"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=20","attractive":">=15<20","neutral":">=8<15","unattractive":"<8"},"pretax3J":{"cheap":">=25","attractive":">=20<25","neutral":">=15<20","unattractive":"<15"},"opMargin":{"cheap":">=25","attractive":">=20<25","neutral":">=15<20","unattractive":"<15"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<2.5","unattractive":">=2.5"},"roic":{"cheap":">=10","attractive":">=8<10","neutral":">=5<8","unattractive":"<5"},"evPretax":{"cheap":"<=15","attractive":">=15<22","neutral":">=22<30","unattractive":">30"}}},"Consumer Cyclical":{"weights":{"frwdPE":0.15,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.1,"pretax3J":0.1,"opMargin":0.25,"netDebtFCF":0.15,"roic":0.15,"evPretax":0.1,"epsTTMpct":0,"divYield":0},"targets":{"frwdPE":{"cheap":"<10","attractive":">=10<20","neutral":">=20<30","unattractive":">=30"},"pegRatio":{"cheap":"<0.8","attractive":">=0.8<1.2","neutral":">=1.2<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"pretax3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"opMargin":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=10","attractive":">=10<14","neutral":">=14<18","unattractive":">18"}}},"Communication Services":{"weights":{"frwdPE":0.2,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.2,"pretax3J":0.15,"opMargin":0.15,"netDebtFCF":0.05,"roic":0.15,"evPretax":0.1,"epsTTMpct":0,"divYield":0},"targets":{"frwdPE":{"cheap":"<10","attractive":">=10<20","neutral":">=20<30","unattractive":">=30"},"pegRatio":{"cheap":"<1","attractive":">=1<1.5","neutral":">=1.5<2","unattractive":">=2"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"pretax3J":{"cheap":">=20","attractive":">=15<20","neutral":">=8<15","unattractive":"<8"},"opMargin":{"cheap":">=20","attractive":">=15<20","neutral":">=8<15","unattractive":"<8"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<2.5","unattractive":">=2.5"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=12","attractive":">=12<19","neutral":">=19<25","unattractive":">25"}}},"Financial Services":{"weights":{"frwdPE":0.1,"pegRatio":0,"high52pct":0.05,"low52pct":0,"ma200pct":0.1,"rendite3J":0,"umsatz3J":0.1,"pretax3J":0.2,"opMargin":0.1,"netDebtFCF":0,"roic":0.25,"evPretax":0,"epsTTMpct":0.05,"divYield":0.05},"targets":{"frwdPE":{"cheap":"<10","attractive":">=10<15","neutral":">=15<25","unattractive":">=25"},"pegRatio":{"cheap":"<1","attractive":">=1<1.3","neutral":">=1.3<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=8","attractive":">=5<8","neutral":">=2<5","unattractive":"<2"},"pretax3J":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"opMargin":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=8","attractive":">=8<11","neutral":">=11<15","unattractive":">15"}}},"Consumer Defensive":{"weights":{"frwdPE":0.1,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.05,"pretax3J":0.2,"opMargin":0.2,"netDebtFCF":0.1,"roic":0.15,"evPretax":0.1,"epsTTMpct":0.05,"divYield":0.05},"targets":{"frwdPE":{"cheap":"<15","attractive":">=15<20","neutral":">=20<25","unattractive":">=25"},"pegRatio":{"cheap":"<1","attractive":">=1<1.3","neutral":">=1.3<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=8","attractive":">=5<8","neutral":">=2<5","unattractive":"<2"},"pretax3J":{"cheap":">=20","attractive":">=15<20","neutral":">=8<15","unattractive":"<8"},"opMargin":{"cheap":">=20","attractive":">=15<20","neutral":">=8<15","unattractive":"<8"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=10","attractive":">=10<14","neutral":">=14<18","unattractive":">18"}}},"Healthcare":{"weights":{"frwdPE":0.1,"pegRatio":0.05,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.15,"pretax3J":0.1,"opMargin":0.2,"netDebtFCF":0.1,"roic":0.15,"evPretax":0.1,"epsTTMpct":0.05,"divYield":0},"targets":{"frwdPE":{"cheap":"<12","attractive":">=12<18","neutral":">=18<25","unattractive":">=25"},"pegRatio":{"cheap":"<1","attractive":">=1<1.5","neutral":">=1.5<2","unattractive":">=2"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=8","attractive":">=5<8","neutral":">=2<5","unattractive":"<2"},"pretax3J":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"opMargin":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=12","attractive":">=12<19","neutral":">=19<25","unattractive":">25"}}},"Energy":{"weights":{"frwdPE":0.05,"pegRatio":0.05,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.05,"pretax3J":0.05,"opMargin":0.15,"netDebtFCF":0.15,"roic":0.2,"evPretax":0.2,"epsTTMpct":0.05,"divYield":0.05},"targets":{"frwdPE":{"cheap":"<8","attractive":">=8<12","neutral":">=12<20","unattractive":">=20"},"pegRatio":{"cheap":"<0.8","attractive":">=0.8<1.2","neutral":">=1.2<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"pretax3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"opMargin":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">7","attractive":">=5<7","neutral":">=3<5","unattractive":"<3"},"evPretax":{"cheap":"<=8","attractive":">=8<11","neutral":">=11<15","unattractive":">15"}}},"Industrials":{"weights":{"frwdPE":0.1,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.05,"pretax3J":0.1,"opMargin":0.2,"netDebtFCF":0.15,"roic":0.15,"evPretax":0.15,"epsTTMpct":0.05,"divYield":0.05},"targets":{"frwdPE":{"cheap":"<12","attractive":">=12<18","neutral":">=18<25","unattractive":">=25"},"pegRatio":{"cheap":"<1","attractive":">=1<1.3","neutral":">=1.3<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"pretax3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"opMargin":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">8","attractive":">=6<8","neutral":">=4<6","unattractive":"<4"},"evPretax":{"cheap":"<=10","attractive":">=10<14","neutral":">=14<18","unattractive":">18"}}},"Basic Materials":{"weights":{"frwdPE":0.1,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.05,"pretax3J":0.1,"opMargin":0.2,"netDebtFCF":0.15,"roic":0.15,"evPretax":0.15,"epsTTMpct":0.05,"divYield":0.05},"targets":{"frwdPE":{"cheap":"<8","attractive":">=8<12","neutral":">=12<20","unattractive":">=20"},"pegRatio":{"cheap":"<1","attractive":">=1<1.3","neutral":">=1.3<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=12","attractive":">=8<12","neutral":">=5<12","unattractive":"<5"},"pretax3J":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"opMargin":{"cheap":">=20","attractive":">=15<20","neutral":">=10<15","unattractive":"<10"},"netDebtFCF":{"cheap":"<1","attractive":">=1<2","neutral":">=2<3","unattractive":">=3"},"roic":{"cheap":">7","attractive":">=5<7","neutral":">=3<5","unattractive":"<3"},"evPretax":{"cheap":"<=8","attractive":">=8<11","neutral":">=11<15","unattractive":">15"}}},"Utilities":{"weights":{"frwdPE":0.05,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.05,"pretax3J":0.05,"opMargin":0.15,"netDebtFCF":0.15,"roic":0.2,"evPretax":0.2,"epsTTMpct":0,"divYield":0.15},"targets":{"frwdPE":{"cheap":"<12","attractive":">=12<18","neutral":">=18<25","unattractive":">=25"},"pegRatio":{"cheap":"<1","attractive":">=1<1.3","neutral":">=1.3<1.8","unattractive":">=1.8"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=7","attractive":">=4<7","neutral":">=2<4","unattractive":"<2"},"pretax3J":{"cheap":">=18","attractive":">=12<18","neutral":">=8<12","unattractive":"<8"},"opMargin":{"cheap":">=18","attractive":">=12<18","neutral":">=8<12","unattractive":"<8"},"netDebtFCF":{"cheap":"<3","attractive":">=3<5","neutral":">=4<5","unattractive":">=5"},"roic":{"cheap":">5","attractive":">=4<5","neutral":">=3<4","unattractive":"<3"},"evPretax":{"cheap":"<=10","attractive":">=10<12","neutral":">=12<14","unattractive":">14"}}},"Real Estate":{"weights":{"frwdPE":0.1,"pegRatio":0,"high52pct":0,"low52pct":0,"ma200pct":0,"rendite3J":0,"umsatz3J":0.15,"pretax3J":0.05,"opMargin":0,"netDebtFCF":0.2,"roic":0.1,"evPretax":0.2,"epsTTMpct":0,"divYield":0.2},"targets":{"frwdPE":{"cheap":"<12","attractive":">=12<18","neutral":">=18<25","unattractive":">=25"},"pegRatio":{"cheap":"<0.8","attractive":">=0.8<1.2","neutral":">=1.2<1.6","unattractive":">=1.6"},"high52pct":{"cheap":">75","attractive":"<=75>50","neutral":"<=50>25","unattractive":"<=25"},"low52pct":{"cheap":"<=25","attractive":"<=50>25","neutral":"<=75>50","unattractive":">75"},"ma200pct":{"cheap":">=25","attractive":">=5<25","neutral":">-5<5","unattractive":"<=-5"},"umsatz3J":{"cheap":">=10","attractive":">=7<10","neutral":">=4<7","unattractive":"<4"},"pretax3J":{"cheap":">=25","attractive":">=20<25","neutral":">=15<20","unattractive":"<15"},"netDebtFCF":{"cheap":"<4","attractive":">=4<6","neutral":">=6<8","unattractive":">=8"},"roic":{"cheap":">5","attractive":">=4<5","neutral":">=3<4","unattractive":"<3"},"evPretax":{"cheap":"<=10","attractive":">=10<13","neutral":">=13<16","unattractive":">16"}}}};
-
+ 
 // Make sure every sector has every metric (fill missing with neutral defaults)
 const ALL_METRICS = [
   'frwdPE','pegRatio',
@@ -860,7 +826,7 @@ const METRIC_LABELS = {
   epsTTMpct: {name:'EPS Yield (TTM)',      sub:'eps ÷ price %',                     lowerBetter:false},
   divYield:  {name:'Dividend Yield',       sub:'forward dividend yield %',          lowerBetter:false},
 };
-
+ 
 // Country -> Currency mapping (for the requested Currency filter)
 const CURRENCY_MAP = {
   'United States':'USD','Canada':'CAD','Bermuda':'USD','Cayman Islands':'USD','Isle of Man':'GBP','Jersey':'GBP',
@@ -870,7 +836,7 @@ const CURRENCY_MAP = {
   'Singapore':'SGD','Australia':'AUD','New Zealand':'NZD','India':'INR','South Korea':'KRW','Israel':'ILS',
   'Brazil':'BRL','Mexico':'MXN','Uruguay':'UYU','United Arab Emirates':'AED','Macau':'MOP'
 };
-
+ 
 /* ============================================================ */
 /* STORAGE                                                       */
 /* ============================================================ */
@@ -881,7 +847,7 @@ const CURRENCY_MAP = {
 const SUPABASE_URL = 'https://qraxraoyxhxalhebtyna.supabase.co';  // e.g. 'https://xyzabc123.supabase.co'
 const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFyYXhyYW95eGh4YWxoZWJ0eW5hIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Nzg5NTY3OTQsImV4cCI6MjA5NDUzMjc5NH0.v2199PM2wJwe41Id8p9NiKEw3jRdk0eyfQWMyJGc5PU';  // e.g. 'eyJhbGciOi...'
 const _hasSB = SUPABASE_URL && SUPABASE_KEY;
-
+ 
 // Supabase REST helper
 async function sbFetch(table, method, opts={}){
   const url = `${SUPABASE_URL}/rest/v1/${table}${opts.query||''}`;
@@ -900,11 +866,11 @@ async function sbFetch(table, method, opts={}){
   if(method==='GET'){return r.json()}
   return {ok:true};
 }
-
+ 
 // Storage layer — uses Supabase if configured, else localStorage, else in-memory
 const _hasLS = (()=>{try{const k='__t';localStorage.setItem(k,'1');localStorage.removeItem(k);return true}catch{return false}})();
 const _hasWS = typeof window!=='undefined' && window.storage && typeof window.storage.set==='function';
-
+ 
 const STORE = _hasLS ? {
   async get(k){
     try{const v=localStorage.getItem('eq:'+k);return v==null?null:JSON.parse(v)}
@@ -940,7 +906,7 @@ const STORE = _hasLS ? {
   async list(p){return [...this._m.keys()].filter(k=>!p||k.startsWith(p))},
   async del(k){this._m.delete(k);return {ok:true}}
 };
-
+ 
 // Supabase-specific snapshot operations (cloud persistence)
 const SB = {
   async loadSnapshotsMeta(){
@@ -1023,7 +989,7 @@ const SB = {
     }catch(e){return null}
   },
 };
-
+ 
 /* ============================================================ */
 /* STATE                                                         */
 /* ============================================================ */
@@ -1043,7 +1009,7 @@ let state = {
   alerts: [],          // [{id,ticker,condition,value,created,fired,firedAt}]
   advFilters: {},      // {metricKey: [bin labels selected]}
 };
-
+ 
 /* ============================================================ */
 /* CSV PARSING                                                   */
 /* ============================================================ */
@@ -1075,7 +1041,7 @@ function parseCSVLine(line){
   // trim whitespace AND any stray \r from CRLF endings
   return out.map(s=>s.replace(/\r/g,'').trim());
 }
-
+ 
 // Smart decoder: try strict UTF-8, fall back to Windows-1252.
 // CSVs from Excel/PyCharm on macOS are often in mixed encodings.
 async function decodeFile(file){
@@ -1100,9 +1066,9 @@ function decodeBuffer(buf){
     }
   }
 }
-
+ 
 function num(v){if(v===''||v==null)return null;const n=parseFloat(v);return isNaN(n)?null:n}
-
+ 
 // Fuzzy column lookup: ignores any non-ASCII garbage characters in headers,
 // so "Ø Rendite", "� Rendite", "¯ Rendite" all match the same logical column.
 function pick(o, ...candidates){
@@ -1126,7 +1092,7 @@ function pick(o, ...candidates){
   }
   return undefined;
 }
-
+ 
 function normalizeRow(o){
   // Explicit name/country columns (new CSV uses "Company Name", "Company Country")
   const nameVal = pick(o,'Name','Company Name');
@@ -1157,7 +1123,7 @@ function normalizeRow(o){
     // are intentionally ignored — dashboard recalculates them from raw data
   };
 }
-
+ 
 /* ============================================================ */
 /* SCORING                                                       */
 /* ============================================================ */
@@ -1199,7 +1165,7 @@ function scoreStock(row){
   if(wsum===0) return null;
   return {score: total/wsum, coverage: wsum, breakdown};
 }
-
+ 
 /* ----- ALTERNATIVE RANKING MODES ----- */
 // Magic Formula (Greenblatt): rank by RoIC + earnings yield
 // We use RoIC and inverse of EV/Pretax (which is roughly an earnings yield analogue)
@@ -1217,7 +1183,7 @@ function magicFormulaRank(rows){
     _rEv: rankEv.get(r.ticker),
   })).sort((a,b)=>a._magic-b._magic);
 }
-
+ 
 // Value Momentum: combines low Frwd PE rank + 200d moving avg deviation rank
 function valueMomentumRank(rows){
   const valid = rows.filter(r=>r.frwdPE!=null && r.frwdPE>0 && r.price!=null && r.ma200!=null && r.ma200>0);
@@ -1234,13 +1200,13 @@ function valueMomentumRank(rows){
     _rMo: rankMo.get(r.ticker),
   })).sort((a,b)=>a._vm-b._vm);
 }
-
+ 
 const RANKING_MODE_DESC = {
   sector:'Composite score per metric vs. its sector target band (1=Cheap → 4=Unattractive), weighted per sector. Lower = more valuable.',
   magic:'Joel Greenblatt\'s Magic Formula — combined rank of high Return on Invested Capital and low Enterprise Value / Pretax Income (cheapness × quality).',
   momentum:'Value Momentum — combined rank of low Forward P/E and strong price momentum vs. 200-day moving average. Cheap stocks already turning up.'
 };
-
+ 
 /* ----- BIN DEFINITIONS (from "Ranges of Paramters" sheet) ----- */
 const BIN_DEFS = {
   ranking:    {col:'_score', label:'Composite Score Group', desc:'Final sector-weighted attractiveness band (1=best, 4=worst)', bins:['<1','1-2','2-3','3-4','>4']},
@@ -1259,7 +1225,7 @@ const BIN_DEFS = {
   eps:        {col:'_epsYield', label:'EPS Yield % Group', desc:'Earnings per share yield vs. share price', bins:['<4','4-6','6-8','8-10','>10']},
   divYield:   {col:'divYield', label:'Forward Dividend Yield Group', desc:'Forward expected dividend yield', bins:['0-1','1-2','3-4','4-5','>5']},
 };
-
+ 
 function enrich(r){
   // always recompute score (targets may have changed since last enrich)
   // price-derived fields: only compute once (they come from immutable raw data)
@@ -1287,7 +1253,7 @@ function enrich(r){
   return r;
 }
 function enrichAll(rows){rows.forEach(enrich);return rows}
-
+ 
 // Strip stale enrichment flags from rows loaded from localStorage
 // (they were saved with _score/_enriched from a previous session/targets)
 function stripEnrichment(rows){
@@ -1300,7 +1266,7 @@ function stripEnrichment(rows){
   });
   return rows;
 }
-
+ 
 // Test if a value falls into a string bin like "10-20", "<5", ">30", "1-1.5"
 function valueInBin(val, bin){
   if(val==null) return false;
@@ -1313,7 +1279,7 @@ function valueInBin(val, bin){
   if((m=s.match(/^(-\d+(?:\.\d+)?)-(-?\d+(?:\.\d+)?)$/))) return val>=parseFloat(m[1]) && val<parseFloat(m[2]);
   return false;
 }
-
+ 
 function applyAdvFilters(rows){
   const af = state.advFilters;
   const active = Object.entries(af).filter(([,bins])=>bins && bins.length);
@@ -1328,7 +1294,7 @@ function applyAdvFilters(rows){
     });
   });
 }
-
+ 
 /* ============================================================ */
 /* FILTERING                                                     */
 /* ============================================================ */
@@ -1348,7 +1314,7 @@ function applyFilters(rows,f){
     return true;
   });
 }
-
+ 
 /* ============================================================ */
 /* RENDERING                                                     */
 /* ============================================================ */
@@ -1360,7 +1326,7 @@ function median(arr){
 }
 function fmt(n,d=2){if(n==null||isNaN(n))return '—';return n.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d})}
 function fmtInt(n){if(n==null)return '—';return n.toLocaleString('en-US')}
-
+ 
 function renderKPIs(){
   const rows = applyFilters(state.rows,state.filters);
   const scored = rows.map(r=>({...r,_s:scoreStock(r)})).filter(r=>r._s);
@@ -1380,7 +1346,7 @@ function renderKPIs(){
       <div class="kpi-sub">${k.sub}</div>
     </div>`).join('');
 }
-
+ 
 function renderFilters(){
   const allSect = [...new Set(state.rows.map(r=>r.sector))].filter(x=>x&&x!=='Unknown').sort();
   const allCty  = [...new Set(state.rows.map(r=>r.country))].filter(x=>x&&x!=='Unknown').sort();
@@ -1398,7 +1364,7 @@ function renderFilters(){
   document.getElementById('fSearch').value=state.filters.search;
   document.getElementById('rMinOpMargin').value=state.rankFilters.minOpMargin;
 }
-
+ 
 /* ---- BAR CHART (animated) ---- */
 function barChart(elId,data,opts={}){
   const el=document.getElementById(elId);
@@ -1425,7 +1391,7 @@ function barChart(elId,data,opts={}){
   svg += '</svg>';
   el.innerHTML = svg;
 }
-
+ 
 /* ---- DONUT / radial ---- */
 function donutChart(elId,data){
   const el=document.getElementById(elId);
@@ -1461,7 +1427,7 @@ function donutChart(elId,data){
   svg += `</svg>`;
   el.innerHTML = svg;
 }
-
+ 
 /* ---- SCATTER ---- */
 function scatterChart(elId,data,topIds){
   const el=document.getElementById(elId);
@@ -1507,7 +1473,7 @@ function scatterChart(elId,data,topIds){
   svg += `</svg>`;
   el.innerHTML = svg;
 }
-
+ 
 /* ---- LINE chart for history ---- */
 function lineChart(elId,series,labels){
   const el=document.getElementById(elId);
@@ -1548,7 +1514,7 @@ function lineChart(elId,series,labels){
   svg += `</svg>`;
   el.innerHTML=svg;
 }
-
+ 
 /* ============================================================ */
 /* VIEW RENDERERS                                                */
 /* ============================================================ */
@@ -1580,7 +1546,7 @@ function renderOverview(){
   // full stock table
   renderStockTable();
 }
-
+ 
 function renderRanking(){
   if(!state.rows.length) return;
   // mode description
@@ -1589,10 +1555,10 @@ function renderRanking(){
   document.querySelectorAll('#rankModeSwitch button').forEach(b=>{
     b.classList.toggle('active', b.dataset.mode===state.rankMode);
   });
-
+ 
   let filtered = applyFilters(state.rows,state.rankFilters);
   filtered = applyAdvFilters(filtered);
-
+ 
   let ranked;
   if(state.rankMode==='magic'){
     ranked = magicFormulaRank(filtered).slice(0,100);
@@ -1605,10 +1571,10 @@ function renderRanking(){
       .sort((a,b)=>a._s.score-b._s.score)
       .slice(0,100);
   }
-
+ 
   const list = document.getElementById('topStocksList');
   if(!ranked.length){list.innerHTML='<div class="empty">No stocks match the current filters</div>';return}
-
+ 
   list.innerHTML = ranked.map((r,i)=>{
     let scoreVal, cls;
     if(state.rankMode==='magic'){scoreVal=r._magic;cls='score-1'}
@@ -1629,7 +1595,7 @@ function renderRanking(){
     </div>`;
   }).join('');
 }
-
+ 
 function renderSectors(){
   if(!state.rows.length) return;
   const sects = [...new Set(state.rows.map(r=>r.sector))].filter(x=>x&&x!=='Unknown').sort();
@@ -1671,7 +1637,7 @@ function renderSectors(){
     rows.map(r=>({label:r.sector,value:r.ret||0,dec:1})).sort((a,b)=>b.value-a.value),
     {color:'#3ad48f',barH:20,gap:6,labelW:150});
 }
-
+ 
 function renderTargetsEditor(){
   // sector tabs
   const sects = Object.keys(state.targets);
@@ -1712,7 +1678,7 @@ function renderTargetsEditor(){
     });
   });
 }
-
+ 
 function applyTargetInput(inp){
   const m=inp.dataset.m, f=inp.dataset.f;
   if(!m || !f) return;
@@ -1731,13 +1697,13 @@ function applyTargetInput(inp){
     sec.targets[m][f] = inp.value.trim() || null;
   }
 }
-
+ 
 // Read all visible target inputs into state before saving
 // (catches any unsaved edits where user didn't tab/click away)
 function flushTargetInputs(){
   document.querySelectorAll('#targetGrid input').forEach(inp=>applyTargetInput(inp));
 }
-
+ 
 function renderHistory(){
   const list = document.getElementById('historyList');
   if(!state.snapshots.length){
@@ -1766,7 +1732,7 @@ function renderHistory(){
   ];
   lineChart('chartHistory',series,labels);
 }
-
+ 
 /* ============================================================ */
 /* SNAPSHOTS                                                     */
 /* ============================================================ */
@@ -1800,7 +1766,7 @@ async function saveSnapshot(rows,name,customDate=null){
   _recoCache = null;
   return {skipped:false,id};
 }
-
+ 
 function parseDateFromFilename(name){
   const m = name.match(/analyse_ergebnisse_(\d{2})(\d{2})(\d{2})/i);
   if(!m) return null;
@@ -1810,7 +1776,7 @@ function parseDateFromFilename(name){
   if(month<1||month>12||day<1||day>31) return null;
   return `${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
 }
-
+ 
 async function loadSnapshot(id){
   // Try localStorage first, then Supabase
   let rows = await STORE.get('snapshot_data:'+id);
@@ -1827,7 +1793,7 @@ async function loadSnapshot(id){
   renderAll();
   toast('Snapshot loaded');
 }
-
+ 
 async function deleteSnapshot(id){
   if(!confirm('Delete this snapshot permanently?')) return;
   await STORE.del('snapshot_data:'+id);
@@ -1846,7 +1812,7 @@ async function deleteSnapshot(id){
   renderAll();
   toast('Snapshot deleted');
 }
-
+ 
 function updateDsInfo(){
   const el=document.getElementById('dsInfo');
   if(!state.rows.length){
@@ -1857,7 +1823,7 @@ function updateDsInfo(){
   el.innerHTML=`<div><b>${state.rows.length}</b> stocks · ${snap?snap.date:'unsaved'}</div>
     <div style="font-size:9px;text-transform:uppercase;letter-spacing:0.12em;color:var(--ink3);margin-top:3px">${state.snapshots.length} snapshot${state.snapshots.length===1?'':'s'} stored</div>`;
 }
-
+ 
 /* ============================================================ */
 /* TARGETS PERSISTENCE                                           */
 /* ============================================================ */
@@ -1885,7 +1851,7 @@ async function resetTargets(){
   renderOverview();
   toast('Targets reset');
 }
-
+ 
 /* ============================================================ */
 /* RECOMMENDATIONS — pattern-based outperformance analysis        */
 /* ============================================================ */
@@ -1928,18 +1894,18 @@ function pearson(xs,ys){
   const den=Math.sqrt(dx*dy);return den===0?0:num/den;
 }
 function clampDelta(d,cap){if(d==null||isNaN(d))return null;return Math.max(-cap,Math.min(cap,d))}
-
+ 
 async function computeRecommendations(){
   const snaps = await loadAllSnapshotData();
   if(snaps.length<2) return null;
-
+ 
   // 1. Index each snapshot by ticker
   const indexed = snaps.map(s=>{
     const m = new Map();
     s.rows.forEach(r=>m.set(r.ticker,r));
     return {meta:s.meta,map:m};
   });
-
+ 
   // 2. Build observation panel: each (ticker, pair i→i+1) yields metric-deltas + score-delta
   const observations = []; // {ticker, sector, deltas:{m:val}, dScore}
   for(let i=0;i<indexed.length-1;i++){
@@ -1960,7 +1926,7 @@ async function computeRecommendations(){
     }
   }
   if(observations.length<10) return {insufficient:true,obsCount:observations.length};
-
+ 
   // 3. For each metric, correlate deltas with -dScore (so positive r = "good")
   const leading = {}; // m -> {r, n}
   for(const m of ALL_METRICS){
@@ -1970,7 +1936,7 @@ async function computeRecommendations(){
     });
     leading[m] = {r:pearson(xs,ys), n:xs.length};
   }
-
+ 
   // 4. Sector momentum: median dScore per sector (negative = improving)
   const sectMom = {};
   observations.forEach(o=>{
@@ -1980,7 +1946,7 @@ async function computeRecommendations(){
   const sectorMomentum = Object.entries(sectMom).map(([sector,arr])=>({
     sector, n:arr.length, median: median(arr)
   })).filter(s=>s.n>=3).sort((a,b)=>a.median-b.median);
-
+ 
   // 5. Per-stock signal from MOST RECENT pair
   const lastA = indexed[indexed.length-2].map;
   const lastB = indexed[indexed.length-1].map;
@@ -2019,10 +1985,10 @@ async function computeRecommendations(){
     });
   }
   recos.sort((a,b)=>b.signal-a.signal);
-
+ 
   return {leading,sectorMomentum,recos,obsCount:observations.length,snapCount:snaps.length};
 }
-
+ 
 async function renderRecommendations(){
   const empty = document.getElementById('recoEmpty');
   const content = document.getElementById('recoContent');
@@ -2067,7 +2033,7 @@ async function renderRecommendations(){
     return;
   }
   state._recoData = data;
-
+ 
   // KPIs
   const buys = data.recos.filter(r=>r.signal>0 && r.confidence>=0.5).length;
   const strongBuys = data.recos.filter(r=>r.signal>0 && r.confidence>=0.7).length;
@@ -2086,17 +2052,17 @@ async function renderRecommendations(){
       <div class="kpi-value ${k.mono?'mono':''}">${k.val}</div>
       <div class="kpi-sub">${k.sub}</div>
     </div>`).join('');
-
+ 
   // Leading indicators chart
   const leadArr = Object.entries(data.leading)
     .map(([m,v])=>({label:METRIC_LABELS[m].name,value:v.r,raw:m}))
     .sort((a,b)=>Math.abs(b.value)-Math.abs(a.value));
   divergingBarChart('chartLeading',leadArr);
-
+ 
   // Sector momentum chart
   const momArr = data.sectorMomentum.map(s=>({label:s.sector,value:-s.median,dec:2}));
   divergingBarChart('chartSectorMomentum',momArr);
-
+ 
   // populate filter dropdowns
   const sects = [...new Set(data.recos.map(r=>r.sector))].filter(x=>x).sort();
   const ctys  = [...new Set(data.recos.map(r=>r.country))].filter(x=>x).sort();
@@ -2106,10 +2072,10 @@ async function renderRecommendations(){
   fillSel('recCountry',ctys,state.recFilters.country);
   fillSel('recCurrency',curs,state.recFilters.currency);
   document.getElementById('recMinConf').value = state.recFilters.minConf;
-
+ 
   renderRecoList();
 }
-
+ 
 function renderRecoList(){
   const data = state._recoData; if(!data) return;
   const f = state.recFilters;
@@ -2121,7 +2087,7 @@ function renderRecoList(){
     if(r.confidence<minConf) return false;
     return true;
   }).slice(0,100);
-
+ 
   const el = document.getElementById('recoList');
   if(!list.length){el.innerHTML='<div class="empty">No recommendations match the current filters</div>';return}
   el.innerHTML = list.map((r,i)=>{
@@ -2146,7 +2112,7 @@ function renderRecoList(){
     </div>`;
   }).join('');
 }
-
+ 
 /* Diverging bar chart for correlations / momentum */
 function divergingBarChart(elId,data){
   const el=document.getElementById(elId);
@@ -2174,7 +2140,7 @@ function divergingBarChart(elId,data){
   svg += '</svg>';
   el.innerHTML=svg;
 }
-
+ 
 /* ============================================================ */
 /* WATCHLIST                                                     */
 /* ============================================================ */
@@ -2195,7 +2161,7 @@ function updateWatchBadge(){
   const b = document.getElementById('wlBadge');
   b.setAttribute('data-count', state.watchlist.length);
 }
-
+ 
 function renderWatchlist(){
   const list = document.getElementById('watchlistList');
   if(!state.watchlist.length){
@@ -2225,7 +2191,7 @@ function renderWatchlist(){
     </div>`;
   }).join('');
 }
-
+ 
 /* ============================================================ */
 /* STOCK DETAIL MODAL                                            */
 /* ============================================================ */
@@ -2236,7 +2202,7 @@ async function openStockDetail(ticker){
   const sc = scoreStock(r);
   const sect = state.targets[r.sector];
   const isStarred = state.watchlist.includes(ticker);
-
+ 
   // Build per-metric breakdown with band labels
   const metricRows = ALL_METRICS.map(m=>{
     const lbl = METRIC_LABELS[m];
@@ -2256,7 +2222,7 @@ async function openStockDetail(ticker){
       <td>${fmt(val,2)} ${val!=null && t ? `<span class="band ${bandClass}">${bandLabel}</span>`:''}</td>
     </tr>`;
   }).join('');
-
+ 
   // Price metrics
   const priceRows = `
     <tr><td>Current Price</td><td>${fmt(r.price,2)}</td></tr>
@@ -2266,7 +2232,7 @@ async function openStockDetail(ticker){
     <tr><td>EPS (TTM)</td><td>${fmt(r.eps,2)}</td></tr>
     <tr><td>EPS Yield</td><td>${fmt(r._epsYield,2)}%</td></tr>
   `;
-
+ 
   // Score history across snapshots
   const snaps = await loadAllSnapshotData();
   const history = snaps.map(s=>{
@@ -2275,7 +2241,7 @@ async function openStockDetail(ticker){
     const rs = scoreStock(row);
     return {date:s.meta.date,score:rs?.score,price:row.price,frwdPE:row.frwdPE,rendite:row.rendite3J};
   }).filter(x=>x);
-
+ 
   let historySection = '';
   if(history.length>=1){
     const w = 460, h = 200, pad = {l:40,r:20,t:20,b:30};
@@ -2316,7 +2282,7 @@ async function openStockDetail(ticker){
         </div>`;
     }
   }
-
+ 
   document.getElementById('modal').innerHTML = `
     <div class="modal-head">
       <div>
@@ -2357,7 +2323,7 @@ async function openStockDetail(ticker){
   document.getElementById('modalBackdrop').classList.add('open');
 }
 function closeModal(){document.getElementById('modalBackdrop').classList.remove('open')}
-
+ 
 /* ============================================================ */
 /* INLINE STOCK DRILLDOWN (Overview & Recommendations tabs)      */
 /* ============================================================ */
@@ -2383,7 +2349,7 @@ function searchStocks(q,limit=8){
   }
   return results;
 }
-
+ 
 function renderDrillSuggestions(query,suggBoxId,onPick){
   const box = document.getElementById(suggBoxId);
   const matches = searchStocks(query,10);
@@ -2406,7 +2372,7 @@ function renderDrillSuggestions(query,suggBoxId,onPick){
     });
   });
 }
-
+ 
 async function renderStockDrilldown(ticker, targetId, includeReco=false){
   const target = document.getElementById(targetId);
   const r = state.rows.find(x=>x.ticker===ticker);
@@ -2415,7 +2381,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
   const sc = scoreStock(r);
   const sect = state.targets[r.sector];
   const isStarred = state.watchlist.includes(ticker);
-
+ 
   // ---- Key insights generator ----
   const insights = [];
   // valuation signals
@@ -2456,7 +2422,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
     else if(sc.score>3) insights.unshift({tag:'COMPOSITE: UNATTRACTIVE',color:'var(--red)',text:`Composite score of ${fmt(sc.score,2)} — falls into the unattractive band for its sector.`});
     else if(sc.score<2.5) insights.unshift({tag:'COMPOSITE: ATTRACTIVE',color:'var(--accent)',text:`Composite score of ${fmt(sc.score,2)} — sits in the attractive zone vs. sector targets.`});
   }
-
+ 
   // ---- Per-metric breakdown ----
   const metricRows = ALL_METRICS.map(m=>{
     const lbl = METRIC_LABELS[m];
@@ -2476,7 +2442,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
       <td>${fmt(val,2)} ${val!=null && t ? `<span class="band ${bandClass}">${bandLabel}</span>`:''}</td>
     </tr>`;
   }).join('');
-
+ 
   // ---- Price block ----
   const priceRows = `
     <tr><td>Current Price</td><td>${fmt(r.price,2)} ${r.currency}</td></tr>
@@ -2486,7 +2452,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
     <tr><td>EPS (TTM)</td><td>${fmt(r.eps,2)}</td></tr>
     <tr><td>EPS Yield</td><td>${fmt(r._epsYield,2)}%</td></tr>
   `;
-
+ 
   // ---- Score history ----
   const snaps = await loadAllSnapshotData();
   const history = snaps.map(s=>{
@@ -2495,7 +2461,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
     const rs = scoreStock(row);
     return {date:s.meta.date,score:rs?.score,price:row.price,frwdPE:row.frwdPE};
   }).filter(x=>x);
-
+ 
   let historySection = '';
   if(history.length>=1){
     const w=460,h=180,pad={l:40,r:20,t:20,b:30};
@@ -2521,7 +2487,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
       historySection = `<div class="modal-section"><h3>Score History</h3>${svg}</div>`;
     }
   }
-
+ 
   // ---- Reco signal (only on reco tab) ----
   let recoSection = '';
   if(includeReco && state._recoData){
@@ -2552,7 +2518,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
       </div>`;
     }
   }
-
+ 
   // ---- Insights cards ----
   const insightsHtml = insights.length ? `
     <div class="modal-section">
@@ -2565,7 +2531,7 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
           </div>`).join('')}
       </div>
     </div>` : '';
-
+ 
   target.innerHTML = `
     <div style="background:var(--bg);border:1px solid var(--line2);padding:24px 28px;animation:fadeUp .35s">
       <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:18px">
@@ -2608,12 +2574,12 @@ async function renderStockDrilldown(ticker, targetId, includeReco=false){
       </div>
     </div>`;
 }
-
+ 
 async function toggleWatchAndRefresh(ticker,targetId,includeReco){
   await toggleWatch(ticker);
   renderStockDrilldown(ticker,targetId,includeReco);
 }
-
+ 
 /* ============================================================ */
 /* COMPARE TOOL                                                  */
 /* ============================================================ */
@@ -2643,7 +2609,7 @@ function renderCompare(){
     </div>`;
   }).join('');
   document.getElementById('compareSlots').innerHTML = slotsHtml;
-
+ 
   // table
   const filled = state.compareSlots.map(t=>t?state.rows.find(r=>r.ticker===t):null).filter(x=>x);
   if(filled.length<2){
@@ -2724,7 +2690,7 @@ async function pickStock(ticker){
   closePicker();
   renderCompare();
 }
-
+ 
 /* ============================================================ */
 /* ALERTS                                                        */
 /* ============================================================ */
@@ -2820,7 +2786,7 @@ function renderAlerts(){
     </div>`;
   }).join('');
 }
-
+ 
 /* ============================================================ */
 /* ADVANCED FILTERS (Data_Output style)                          */
 /* ============================================================ */
@@ -2835,7 +2801,7 @@ function renderAdvFilters(){
   const matches = applyAdvFilters(state.rows);
   document.getElementById('advFilterMatchCount').textContent = matches.length;
   document.getElementById('advFilterCount').textContent = Object.values(state.advFilters).filter(b=>b&&b.length).length;
-
+ 
   wrap.innerHTML = Object.entries(BIN_DEFS).map(([key,def])=>{
     const selected = state.advFilters[key] || [];
     // count per bin
@@ -2880,7 +2846,7 @@ async function clearAdvFilters(){
   await STORE.set('adv_filters',{});
   renderAdvFilters();
 }
-
+ 
 /* ============================================================ */
 /* IMPROVED RECOMMENDATIONS — Decision-Tree Ensemble             */
 /* ============================================================ */
@@ -2951,18 +2917,18 @@ function featureImportance(trees){
   trees.forEach(walk);
   return counts;
 }
-
+ 
 /* Override computeRecommendations to use decision-tree ensemble */
 async function computeRecommendations(){
   const snaps = await loadAllSnapshotData();
   if(snaps.length<2) return null;
-
+ 
   const indexed = snaps.map(s=>{
     const m = new Map();
     s.rows.forEach(r=>{enrich(r);m.set(r.ticker,r)});
     return {meta:s.meta,map:m};
   });
-
+ 
   // Diagnostics — track why pairs are dropped
   const diag = {
     totalPairs:0,           // tickers in left snapshot
@@ -2976,7 +2942,7 @@ async function computeRecommendations(){
     sampleTickersRight:[],
     snapshotSizes:indexed.map(x=>({date:x.meta.date,size:x.map.size})),
   };
-
+ 
   // 1. Build training samples: each (ticker, pair i→i+1) is a sample
   const samples = [];
   for(let i=0;i<indexed.length-1;i++){
@@ -3005,9 +2971,9 @@ async function computeRecommendations(){
   }
   diag.sampleSectorsLeft = [...diag.sampleSectorsLeft];
   diag.sampleSectorsRight = [...diag.sampleSectorsRight];
-
+ 
   if(samples.length<10) return {insufficient:true,obsCount:samples.length,diag};
-
+ 
   // 2. Train ensemble
   const forest = buildForest(samples,ALL_METRICS,15,4);
   const importance = featureImportance(forest);
@@ -3018,14 +2984,14 @@ async function computeRecommendations(){
     samples.forEach(s=>{if(s.x[m]!=null){xs.push(s.x[m]);ys.push(s.y)}});
     leading[m] = {r:pearson(xs,ys), n:xs.length, importance:importance[m]||0};
   }
-
+ 
   // 3. Sector momentum (unchanged)
   const sectMom={};
   samples.forEach(s=>{(sectMom[s.sector]=sectMom[s.sector]||[]).push(-s.y)});
   const sectorMomentum = Object.entries(sectMom).map(([sector,arr])=>({
     sector,n:arr.length,median:median(arr)
   })).filter(s=>s.n>=3).sort((a,b)=>a.median-b.median);
-
+ 
   // 4. Per-stock prediction from latest pair
   const lastA=indexed[indexed.length-2].map, lastB=indexed[indexed.length-1].map;
   const recos=[];
@@ -3048,7 +3014,7 @@ async function computeRecommendations(){
     const agreement = 1/(1+stdev*0.5);
     const magnitude = Math.min(Math.abs(pred)/2, 1);
     const conf = Math.min(0.99, agreement*0.5 + magnitude*0.5);
-
+ 
     // top contributors via importance × delta sign
     const contribs = ALL_METRICS
       .filter(m=>x[m]!=null && (importance[m]||0)>0)
@@ -3058,7 +3024,7 @@ async function computeRecommendations(){
       })
       .sort((a,b)=>(b.imp*Math.abs(b.delta))-(a.imp*Math.abs(a.delta)))
       .slice(0,3);
-
+ 
     recos.push({
       ticker:tk, name:b.name, country:b.country, currency:b.currency, sector:b.sector,
       signal:pred, confidence:conf,
@@ -3068,10 +3034,10 @@ async function computeRecommendations(){
     });
   }
   recos.sort((a,b)=>b.signal-a.signal);
-
+ 
   return {leading,sectorMomentum,recos,obsCount:samples.length,snapCount:snaps.length,forest,importance};
 }
-
+ 
 /* ============================================================ */
 /* INIT                                                          */
 /* ============================================================ */
@@ -3079,7 +3045,7 @@ async function computeRecommendations(){
 /* FULL STOCK TABLE (Overview)                                   */
 /* ============================================================ */
 let _tableSort = {col:'_score', dir:1}; // dir: 1=asc, -1=desc
-
+ 
 const TABLE_COLS = [
   {key:'ticker',   label:'Ticker',     fmt:(r)=>r.ticker||'—',                                        align:'left',  sortable:true},
   {key:'name',     label:'Company',    fmt:(r)=>(r.name||'').slice(0,30),                              align:'left',  sortable:true},
@@ -3099,13 +3065,13 @@ const TABLE_COLS = [
   {key:'price',    label:'Price',      fmt:(r)=>r.price!=null?fmt(r.price,2):'—',                      align:'right', sortable:true},
   {key:'_pctMA',   label:'vs 200d MA', fmt:(r)=>r._pctMA!=null?(r._pctMA>=0?'+':'')+fmt(r._pctMA,1)+'%':'—', align:'right', sortable:true},
 ];
-
+ 
 function renderStockTable(){
   if(!state.rows.length) return;
   const filtered = applyFilters(state.rows, state.filters);
   const advFiltered = applyAdvFilters(filtered);
   advFiltered.forEach(enrich);
-
+ 
   // sort
   const col = _tableSort.col;
   const dir = _tableSort.dir;
@@ -3117,10 +3083,10 @@ function renderStockTable(){
     if(typeof av==='string') return dir * av.localeCompare(bv);
     return dir * (av - bv);
   });
-
+ 
   document.getElementById('stockTableCount').textContent =
     `${sorted.length.toLocaleString()} stocks · sorted by ${TABLE_COLS.find(c=>c.key===col)?.label||col}`;
-
+ 
   // header
   const head = document.getElementById('stockTableHead');
   head.innerHTML = TABLE_COLS.map(c=>{
@@ -3128,12 +3094,12 @@ function renderStockTable(){
     const arrow = active ? (dir===1?' ↑':' ↓') : '';
     return `<th onclick="sortTable('${c.key}')" style="padding:9px 12px;text-align:${c.align};cursor:${c.sortable?'pointer':'default'};white-space:nowrap;border-bottom:1px solid var(--line2);color:${active?'var(--accent)':'var(--ink3)'};user-select:none">${c.label}${arrow}</th>`;
   }).join('');
-
+ 
   // body — render all rows but virtualise display height with tbody max-height
   const scoreArr = sorted.map(r=>r._score).filter(x=>x!=null);
   const minScore = scoreArr.length ? Math.min(...scoreArr) : 0;
   const maxScore = scoreArr.length ? Math.max(...scoreArr) : 4;
-
+ 
   const body = document.getElementById('stockTableBody');
   body.innerHTML = sorted.map((r,i)=>{
     const sc = r._score;
@@ -3148,7 +3114,7 @@ function renderStockTable(){
     </tr>`;
   }).join('');
 }
-
+ 
 function sortTable(col){
   if(_tableSort.col === col){
     _tableSort.dir *= -1;
@@ -3158,7 +3124,7 @@ function sortTable(col){
   }
   renderStockTable();
 }
-
+ 
 function exportTableCSV(){
   const filtered = applyFilters(state.rows, state.filters);
   const advFiltered = applyAdvFilters(filtered);
@@ -3177,7 +3143,7 @@ function exportTableCSV(){
 }
 window.sortTable = sortTable;
 window.exportTableCSV = exportTableCSV;
-
+ 
 function renderAll(){
   if(state.rows.length) enrichAll(state.rows);
   renderOverview();
@@ -3194,18 +3160,18 @@ function renderAll(){
   updateAlertBadge();
   updateDsInfo();
 }
-
+ 
 function toast(msg){
   const t=document.createElement('div');t.className='toast';t.textContent=msg;
   document.body.appendChild(t);
   setTimeout(()=>t.remove(),2400);
 }
-
+ 
 function clearFilters(){
   state.filters={sector:'',country:'',currency:'',search:''};
   renderOverview();
 }
-
+ 
 async function recalculateAll(){
   if(!state.snapshots.length){toast('No snapshots loaded');return}
   // load newest snapshot
@@ -3235,7 +3201,7 @@ function clearRecFilters(){
   state.recFilters={sector:'',country:'',currency:'',minConf:'0.5'};
   renderRecommendations();
 }
-
+ 
 // File handler
 async function handleFile(file){
   if(!file) return;
@@ -3250,7 +3216,7 @@ async function handleFile(file){
   renderAll();
   toast(`Loaded ${rows.length} stocks${date?' · '+date:''} (${encoding})`);
 }
-
+ 
 // File input handler — supports multiple files (for manual sync-all)
 document.getElementById('fileInput').addEventListener('change',async e=>{
   const files = Array.from(e.target.files||[]);
@@ -3279,71 +3245,13 @@ document.getElementById('fileInput').addEventListener('change',async e=>{
   }
   e.target.value=''; // reset so same file can be picked again
 });
-
-/* ============================================================ */
-/* LOCAL ARCHIVE SERVER                                          */
-/* ============================================================ */
-const SERVER_URL = 'http://localhost:8765';
-let _serverOnline = false;
-
-async function checkServer(){
-  const ind = document.getElementById('connInd');
-  try{
-    const r = await fetch(SERVER_URL+'/health',{cache:'no-store'});
-    if(!r.ok) throw new Error('bad status');
-    const data = await r.json();
-    _serverOnline = true;
-    ind.classList.add('online');ind.classList.remove('offline');
-    ind.querySelector('.conn-label').textContent = `archive · ${data.count} files`;
-    ind.title = `Connected to local archive server\n${data.archive}\n${data.count} CSV files available`;
-    return true;
-  }catch(e){
-    _serverOnline = false;
-    ind.classList.remove('online');ind.classList.add('offline');
-    ind.querySelector('.conn-label').textContent = 'offline';
-    ind.title = 'Local archive server not running.\nStart it with: python3 watch_archive.py';
-    return false;
-  }
-}
-
-async function refreshLatest(){
-  const ok = await checkServer();
-  if(!ok){
-    toast('Server offline — falling back to file picker');
-    document.getElementById('fileInput').removeAttribute('multiple');
-    document.getElementById('fileInput').click();
-    setTimeout(()=>document.getElementById('fileInput').setAttribute('multiple',''),100);
-    return;
-  }
-  const btn = document.getElementById('refreshBtn');
-  btn.textContent = '… loading';
-  try{
-    const r = await fetch(SERVER_URL+'/latest',{cache:'no-store'});
-    if(!r.ok){const e=await r.json().catch(()=>({error:'fetch failed'}));throw new Error(e.error)}
-    const buf = await r.arrayBuffer();
-    const {text,encoding} = decodeBuffer(buf);
-    const name = (r.headers.get('Content-Disposition')||'').match(/filename="([^"]+)"/)?.[1] || 'analyse_ergebnisse.csv';
-    const rows = parseCSV(text);
-    if(!rows.length) throw new Error('Empty CSV');
-    enrichAll(rows);
-    state.rows = rows;
-    const date = parseDateFromFilename(name);
-    const res = await saveSnapshot(rows,name,date);
-    updateDsInfo();
-    renderAll();
-    toast(res.skipped?`Already loaded · ${name}`:`Loaded ${rows.length} stocks · ${date||'today'} (${encoding})`);
-  }catch(err){
-    toast('Refresh failed: '+err.message);
-  }finally{
-    btn.textContent = '↻ Refresh';
-  }
-}
-
+ 
 async function resyncEverything(){
-  if(!confirm('This will DELETE all stored snapshots and re-import them fresh from the local archive server.\n\nUse this to fix snapshots stored with an older buggy parser. Continue?')) return;
+  if(!confirm('This will DELETE all stored snapshots from this dashboard.\n\nUse this to clear snapshots stored with an older buggy parser — re-upload your CSVs to Supabase afterward to rebuild history. Continue?')) return;
   // delete all snapshot data
   for(const s of state.snapshots){
     await STORE.del('snapshot_data:'+s.id);
+    if(_hasSB) await SB.deleteSnapshot(s.id);
   }
   state.snapshots = [];
   state.activeSnapshotId = null;
@@ -3351,61 +3259,16 @@ async function resyncEverything(){
   await STORE.set('snapshots_meta',[]);
   await STORE.del('active_snapshot');
   _recoCache = null;
-  toast('Cleared all snapshots — re-syncing…');
-  await syncAllHistory();
+  renderAll();
+  toast('Cleared all snapshots — re-upload your CSVs to Supabase to rebuild history');
 }
-
-async function syncAllHistory(){
-  const ok = await checkServer();
-  if(!ok){
-    toast('Server offline — using multi-file picker instead');
-    document.getElementById('fileInput').setAttribute('multiple','');
-    document.getElementById('fileInput').click();
-    return;
-  }
-  const btn = document.getElementById('syncAllBtn');
-  btn.textContent = '… listing';
-  try{
-    const idxR = await fetch(SERVER_URL+'/list',{cache:'no-store'});
-    const idx = await idxR.json();
-    if(!idx.files || !idx.files.length) throw new Error('No files in archive folder');
-    let imported=0, skipped=0, failed=0;
-    for(let i=0;i<idx.files.length;i++){
-      const f = idx.files[i];
-      btn.textContent = `… ${i+1}/${idx.files.length}`;
-      try{
-        const r = await fetch(SERVER_URL+'/file/'+encodeURIComponent(f.name),{cache:'no-store'});
-        if(!r.ok) throw new Error('fetch failed');
-        const buf = await r.arrayBuffer();
-        const {text} = decodeBuffer(buf);
-        const rows = parseCSV(text);
-        if(!rows.length){failed++;continue}
-        enrichAll(rows);
-        const res = await saveSnapshot(rows,f.name,f.date);
-        if(res.skipped) skipped++; else imported++;
-      }catch(e){failed++}
-    }
-    // load the most recent into view
-    const newest = state.snapshots.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
-    if(newest){
-      const rows = await STORE.get('snapshot_data:'+newest.id);
-      if(rows){state.rows=rows;state.activeSnapshotId=newest.id;await STORE.set('active_snapshot',newest.id);enrichAll(state.rows)}
-    }
-    renderAll();
-    toast(`Sync complete · ${imported} new · ${skipped} skipped${failed?' · '+failed+' failed':''}`);
-  }catch(err){
-    toast('Sync failed: '+err.message);
-  }finally{
-    btn.textContent = '↓ Sync All';
-  }
-}
-
+ 
 // drag-drop on overview empty zone
 const dropZone = document.getElementById('emptyOverview');
 ['dragenter','dragover'].forEach(ev=>dropZone.addEventListener(ev,e=>{e.preventDefault();dropZone.classList.add('drag')}));
 ['dragleave','drop'].forEach(ev=>dropZone.addEventListener(ev,e=>{e.preventDefault();dropZone.classList.remove('drag')}));
 dropZone.addEventListener('drop',e=>{handleFile(e.dataTransfer.files[0])});
-
+ 
 // tab switching
 document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('nav.tabs button').forEach(x=>x.classList.remove('active'));
@@ -3415,7 +3278,7 @@ document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('clic
   // re-render charts (svg sizes need element to be visible)
   setTimeout(renderAll,20);
 }));
-
+ 
 // filter listeners
 ['fSector','fCountry','fCurrency','fSearch'].forEach(id=>{
   document.getElementById(id).addEventListener('input',e=>{
@@ -3439,7 +3302,7 @@ document.querySelectorAll('nav.tabs button').forEach(b=>b.addEventListener('clic
     renderRecoList();
   });
 });
-
+ 
 // ranking mode switch
 document.querySelectorAll('#rankModeSwitch button').forEach(b=>{
   b.addEventListener('click',()=>{
@@ -3447,7 +3310,7 @@ document.querySelectorAll('#rankModeSwitch button').forEach(b=>{
     renderRanking();
   });
 });
-
+ 
 // drilldown search inputs
 function bindDrill(inputId,suggId,resultId,includeReco){
   const inp = document.getElementById(inputId);
@@ -3486,58 +3349,16 @@ function bindDrill(inputId,suggId,resultId,includeReco){
 }
 bindDrill('drillSearch','drillSuggestions','drillResult',false);
 bindDrill('drillSearchReco','drillSuggestionsReco','drillResultReco',true);
-
+ 
 // picker search
 document.getElementById('pickerSearch').addEventListener('input',e=>renderPickerList(e.target.value));
-
+ 
 // keyboard escape closes modals
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){closeModal();closePicker()}
 });
-
+ 
 // History tab: multi-file drop zone
-const histDrop = document.getElementById('historyDropZone');
-const histInput = document.getElementById('historyFileInput');
-if(histDrop){
-  ['dragenter','dragover'].forEach(ev=>histDrop.addEventListener(ev,e=>{e.preventDefault();histDrop.classList.add('drag')}));
-  ['dragleave','drop'].forEach(ev=>histDrop.addEventListener(ev,e=>{e.preventDefault();histDrop.classList.remove('drag')}));
-  histDrop.addEventListener('drop',e=>handleMultiUpload(e.dataTransfer.files));
-  histDrop.addEventListener('click',()=>histInput.click());
-  histInput.addEventListener('change',e=>{handleMultiUpload(e.target.files);e.target.value=''});
-}
-async function handleMultiUpload(fileList){
-  const files = Array.from(fileList||[]).filter(f=>f.name.toLowerCase().endsWith('.csv'));
-  if(!files.length){toast('No CSV files found');return}
-  const prog = document.getElementById('uploadProgress');
-  prog.style.display='block';
-  let imported=0, skipped=0, failed=0;
-  for(let i=0;i<files.length;i++){
-    prog.textContent = `Processing ${i+1}/${files.length}: ${files[i].name}`;
-    try{
-      const {text} = await decodeFile(files[i]);
-      const rows = parseCSV(text);
-      if(!rows.length){failed++;continue}
-      enrichAll(rows);
-      const date = parseDateFromFilename(files[i].name);
-      const res = await saveSnapshot(rows, files[i].name, date);
-      if(res.skipped) skipped++; else imported++;
-    }catch(e){failed++;console.warn('Upload error:',e)}
-  }
-  // make newest the active one
-  if(state.snapshots.length){
-    const newest = state.snapshots.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
-    if(newest){
-      let rows = await STORE.get('snapshot_data:'+newest.id);
-      if(!rows && _hasSB) rows = await SB.loadSnapshotData(newest.id);
-      if(rows){state.rows=rows;state.activeSnapshotId=newest.id;await STORE.set('active_snapshot',newest.id);enrichAll(state.rows)}
-    }
-  }
-  prog.textContent = `Done: ${imported} imported · ${skipped} skipped · ${failed?failed+' failed':''}`;
-  setTimeout(()=>{prog.style.display='none'},4000);
-  renderAll();
-  toast(`${imported} snapshot${imported===1?'':'s'} imported`);
-}
-
 // Supabase status label
 function updateSBStatus(){
   const el = document.getElementById('sbStatusLabel');
@@ -3545,7 +3366,7 @@ function updateSBStatus(){
   if(_hasSB) el.innerHTML='<span style="color:var(--accent)">●</span> Connected to Supabase — snapshots persist to cloud';
   else el.innerHTML='<span style="color:var(--ink3)">●</span> Local storage only — set SUPABASE_URL + SUPABASE_KEY to enable cloud persistence';
 }
-
+ 
 // boot
 (async ()=>{
   updateSBStatus();
@@ -3555,13 +3376,13 @@ function updateSBStatus(){
   if(!t) t = await STORE.get('sector_targets');
   if(t) state.targets = {...DEFAULT_TARGETS,...t};
   for(const s in DEFAULT_TARGETS){if(!state.targets[s]) state.targets[s]=DEFAULT_TARGETS[s]}
-
+ 
   // load snapshots meta — prefer Supabase
   let meta = null;
   if(_hasSB) meta = await SB.loadSnapshotsMeta();
   if(!meta) meta = await STORE.get('snapshots_meta');
   if(meta && meta.length) state.snapshots = meta;
-
+ 
   // Always load the NEWEST snapshot on boot (recalculate fresh every session)
   if(state.snapshots.length){
     const newest = state.snapshots.slice().sort((a,b)=>b.date.localeCompare(a.date))[0];
@@ -3576,7 +3397,7 @@ function updateSBStatus(){
       }
     }
   }
-
+ 
   // load watchlist, compare, alerts, adv filters
   const wl = _hasSB ? await SB.loadSetting('watchlist') : null;
   const wlLocal = await STORE.get('watchlist');
@@ -3586,12 +3407,10 @@ function updateSBStatus(){
   const alLocal = await STORE.get('alerts');
   if(Array.isArray(al||alLocal)) state.alerts = al || alLocal;
   const af = await STORE.get('adv_filters'); if(af && typeof af==='object') state.advFilters = af;
-
+ 
   renderAll();
-  checkServer();
-  setInterval(checkServer, 30000);
 })();
-
+ 
 window.loadSnapshot = loadSnapshot;
 window.deleteSnapshot = deleteSnapshot;
 window.saveTargets = saveTargets;
@@ -3613,8 +3432,6 @@ window.toggleBin = toggleBin;
 window.clearAdvFilters = clearAdvFilters;
 window.toggleWatchAndRefresh = toggleWatchAndRefresh;
 window.renderStockDrilldown = renderStockDrilldown;
-window.refreshLatest = refreshLatest;
-window.syncAllHistory = syncAllHistory;
 window.resyncEverything = resyncEverything;
 </script>
 </body>
